@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+numpy
+pandas
+matplotlib
+easyocr
+pillow
+transformers
+torch
+accelerate
